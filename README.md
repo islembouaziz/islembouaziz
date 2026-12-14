@@ -97,7 +97,6 @@ To keep my profile transparent and accurate, I organize my technical background 
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/Git%20%2F%20GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Git / GitHub" />
   <img src="https://img.shields.io/badge/Linux%20%2F%20Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Linux / Ubuntu" />
-  <img src="https://img.shields.io/badge/Qt%20Creator-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt Creator" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP" />
 </p>
 
