@@ -34,7 +34,7 @@ I am **Islem Bouaziz**, a third-year **Computer Science undergraduate student** 
 My academic coursework and personal projects span **Artificial Intelligence & Data Science**, **Software Development**, and **Distributed Systems**. I focus on building a solid foundation in software engineering principles, data-driven applications, and modern system architectures while continuously expanding my practical skills.
 
 - 🎓 **Education:** 3rd-Year Bachelor's Student in Computer Science (*Génie Logiciel*) — Faculty of Sciences of Sfax (FSS)
-- 📍 **Location:** Sfax, Tunisia
+- 📍 **Location:** Ariana, Tunisia
 - 💡 **Core Interests:** Artificial Intelligence (ML, DL, NLP, LLMs, RAG), Full-Stack & Mobile Development, Distributed Systems & Big Data
 - 📫 **Contact:** [islem.bouaziz.cs@gmail.com](mailto:islem.bouaziz.cs@gmail.com)
 
@@ -83,6 +83,9 @@ To keep my profile transparent and accurate, I organize my technical background 
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" alt="Hadoop" />
   <img src="https://img.shields.io/badge/SOA-6366F1?style=flat-square" alt="Service-Oriented Architecture" />
+  <img src="https://img.shields.io/badge/SOAP-3B82F6?style=flat-square" alt="SOAP" />
+  <img src="https://img.shields.io/badge/REST-0EA5E9?style=flat-square" alt="REST" />
+  <img src="https://img.shields.io/badge/XML-8B5CF6?style=flat-square" alt="XML" />
   <img src="https://img.shields.io/badge/Distributed%20Applications-3B82F6?style=flat-square" alt="Distributed Applications" />
   <img src="https://img.shields.io/badge/System%20Architecture-8B5CF6?style=flat-square" alt="Distributed Communication and System Architecture" />
 </p>
@@ -106,25 +109,25 @@ To keep my profile transparent and accurate, I organize my technical background 
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/islembouaziz/multimodal-search-system">Multimodal Search System</a></h3>
-      <p>A multimodal search system combining AI and information retrieval across different data modalities.</p>
-      <p><strong>Focus:</strong> AI • Search & Retrieval • Python</p>
+      <p>Hybrid text and visual (CBIR) image retrieval system combining keyword/metadata search in MySQL with AI-assisted content-based image retrieval.</p>
+      <p><strong>Tech Stack:</strong> PHP • MySQL • AI / CBIR</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/islembouaziz/5_day_ai_agent_kaggle">5-Day AI Agents (Kaggle)</a></h3>
-      <p>Projects and experiments from the 5-Day AI Agents Intensive Course, exploring agent workflows and LLM tooling.</p>
-      <p><strong>Focus:</strong> AI Agents • LLMs • Python</p>
+      <h3><a href="https://github.com/islembouaziz/5_day_ai_agent_kaggle">CV Matcher</a></h3>
+      <p>AI-powered CV and job matching agent (Kaggle 5-Day AI Agents Capstone) using Google Gemini, external job APIs (Arbeitnow, The Muse, Upwork), and modular agent skills.</p>
+      <p><strong>Tech Stack:</strong> Python • FastAPI • Google Gemini • AI Agents</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/islembouaziz/projet_soa_islem_ameni_1.2">SOA Distributed Project</a></h3>
-      <p>Academic project implementing Service-Oriented Architecture (SOA) and distributed application communication.</p>
-      <p><strong>Focus:</strong> SOA • Distributed Systems • APIs</p>
+      <h3><a href="https://github.com/islembouaziz/projet_soa_islem_ameni_1.2">HomiQ</a></h3>
+      <p>Real estate marketplace with AI price estimation built on Service-Oriented Architecture (SOA), integrating a FastAPI REST prediction service, Java JAX-WS SOAP service, and PostgreSQL.</p>
+      <p><strong>Tech Stack:</strong> Python • FastAPI • Java (JAX-WS SOAP) • PostgreSQL • Docker</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/islembouaziz/AmiGo">AmiGo</a></h3>
-      <p>Software development project built with a focus on clean application structure and user experience.</p>
-      <p><strong>Focus:</strong> Software Development • Application Design</p>
+      <p>French-language community app for spontaneous text and video conversations with mutual friend requests, built with a React frontend, Java HTTP/WebSocket gateway, and Java RMI server.</p>
+      <p><strong>Tech Stack:</strong> React • Java • WebSocket • Java RMI • Maven</p>
     </td>
   </tr>
 </table>
@@ -133,7 +136,7 @@ To keep my profile transparent and accurate, I organize my technical background 
 
 ## Certifications
 
-| Certification | Issuer / Platform | Focus Area |
+| Certification | Platform | Focus Area |
 | :--- | :--- | :--- |
 | **Build Chat Applications with OpenAI and LangChain** | 365 Data Science | LLMs, LangChain, Chat Applications |
 | **Intro to LLMs** | 365 Data Science | Large Language Models |
@@ -143,7 +146,7 @@ To keep my profile transparent and accurate, I organize my technical background 
 | **Intermediate Machine Learning** | Kaggle | Machine Learning |
 | **Intro to Deep Learning** | Kaggle | Deep Learning |
 | **Pandas** | Kaggle | Data Manipulation |
-| *Additional Certification Placeholder* | *Issuer* | *Topic* |
+
 
 ---
 
