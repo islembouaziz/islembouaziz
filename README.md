@@ -102,31 +102,29 @@ To keep my profile transparent and accurate, I organize my technical background 
 
 ## Featured Projects
 
-> *Replace the placeholders below with your actual GitHub repository links and descriptions.*
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/islembouaziz/REPO_NAME_1">Project Title 1 (AI / RAG)</a></h3>
-      <p>Brief description of the project, the problem it solves, and your implementation.</p>
-      <p><strong>Tech Stack:</strong> Python • LangChain • LLMs</p>
+      <h3><a href="https://github.com/islembouaziz/multimodal-search-system">Multimodal Search System</a></h3>
+      <p>A multimodal search system combining AI and information retrieval across different data modalities.</p>
+      <p><strong>Focus:</strong> AI • Search & Retrieval • Python</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/islembouaziz/REPO_NAME_2">Project Title 2 (Software / Web)</a></h3>
-      <p>Brief description of the web or mobile application, key features, and architecture.</p>
-      <p><strong>Tech Stack:</strong> React • REST APIs • MySQL</p>
+      <h3><a href="https://github.com/islembouaziz/5_day_ai_agent_kaggle">5-Day AI Agents (Kaggle)</a></h3>
+      <p>Projects and experiments from the 5-Day AI Agents Intensive Course, exploring agent workflows and LLM tooling.</p>
+      <p><strong>Focus:</strong> AI Agents • LLMs • Python</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/islembouaziz/REPO_NAME_3">Project Title 3 (Distributed Systems)</a></h3>
-      <p>Brief description of the distributed application or service-oriented architecture project.</p>
-      <p><strong>Tech Stack:</strong> Java • Docker • SOA</p>
+      <h3><a href="https://github.com/islembouaziz/projet_soa_islem_ameni_1.2">SOA Distributed Project</a></h3>
+      <p>Academic project implementing Service-Oriented Architecture (SOA) and distributed application communication.</p>
+      <p><strong>Focus:</strong> SOA • Distributed Systems • APIs</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/islembouaziz/REPO_NAME_4">Project Title 4 (Databases / Android)</a></h3>
-      <p>Brief description of the database-driven or Android application project.</p>
-      <p><strong>Tech Stack:</strong> Java • Android • Oracle / SQL</p>
+      <h3><a href="https://github.com/islembouaziz/AmiGo">AmiGo</a></h3>
+      <p>Software development project built with a focus on clean application structure and user experience.</p>
+      <p><strong>Focus:</strong> Software Development • Application Design</p>
     </td>
   </tr>
 </table>
